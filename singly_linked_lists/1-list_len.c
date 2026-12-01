@@ -1,0 +1,24 @@
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include "lists.h"
+
+/**
+ * print_list -  prints elements of a linked list
+ * @h: Head of node
+ * Return: Count
+ */
+
+size_t list_len(const list_t *h)
+{
+	size_t count = 0;
+
+	while (h != NULL)
+	{
+		if (h->str == NULL)
+			return (1);
+		h = h->next;
+		count = count + 1;
+	}
+	return (count);
+}
