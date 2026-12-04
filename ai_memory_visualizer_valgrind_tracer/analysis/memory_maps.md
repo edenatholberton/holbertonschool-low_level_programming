@@ -49,6 +49,11 @@ Line 34 is b = a;. It copies the address from a into b. After it,
 there is 1 block on the heap and 2 pointers on the stack that point
 at it. That is called aliasing.
 
+Ownership:
+The heap block is owned by the variable a in main, and main must free it with
+free(a) on line 38. b is only an alias, so b does not own the block and must
+not free it.
+
 Lifetime of the heap block:
 The heap block's lifetime starts when malloc runs (line 12) and ends
 when free runs (line 38). After that, a and b are dangling pointers,
