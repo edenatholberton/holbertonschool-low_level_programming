@@ -1,5 +1,8 @@
 # Valgrind analysis
 
+AI use: The explanations in this file were first written by an AI, and I checked
+them against the Valgrind output and corrected them.
+
 ## 1. heap_example.c
 
 Valgrind reports 1 issue.

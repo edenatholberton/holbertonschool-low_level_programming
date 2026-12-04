@@ -15,6 +15,10 @@ block was ever allocated.
 Category of undefined behaviour:
 NULL dereference.
 
+Deterministic:
+The crash is deterministic: n is always 0 on line 25, so allocate_numbers always
+returns NULL, and line 32 writes through NULL on every run.
+
 Causal chain:
 1. Line 25: n is set to 0.
 2. Line 30: allocate_numbers(0) is called. Because n <= 0 (line 9), it
