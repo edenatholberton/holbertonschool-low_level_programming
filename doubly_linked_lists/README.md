@@ -3,3 +3,4 @@
 - 0-print_dlistint.c: Prints the elements of a dlistint_t list and returns the number of nodes
 - 1-dlistint_len.c: Returns the number of nodes in a dlistint_t list.
 - 2-add_dnodeint.c: Adds a new node at the beginning of a dlistint_t list.
+- 3-add_dnodeint_end.c: Adds a new node at the end of a dlistint_t list.
