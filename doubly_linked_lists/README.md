@@ -8,3 +8,4 @@
 - 5-get_dnodeint.c: Returns the nth node of a dlistint_t list.
 - 6-sum_dlistint.c: Returns the sum of the data in a dlistint_t list.
 - 7-insert_dnodeint.c: Inserts a new node at a given position in a dlistint_t list.
+- 8-delete_dnodeint.c: Deletes the node at a given index of a dlistint_t list.
